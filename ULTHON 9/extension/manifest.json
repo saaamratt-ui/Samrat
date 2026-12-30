@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "ULTHON \u2014 Your AI. Your Commands.",
+  "version": "4.0.0",
+  "description": "Gemini-powered browser agent with verified browser actions and approval-based workflows.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "http://localhost:4317/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "ULTHON"
+  },
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
